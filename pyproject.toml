@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "psychology"
+version = "1.0.0"
+description = "Psychology 101 — powered by Quest Engine"
+requires-python = ">=3.10"
+dependencies = ["quest-engine @ git+https://github.com/thorski1/quest-engine.git"]
+
+[tool.setuptools.packages.find]
+include = ["psychology_quest*"]
