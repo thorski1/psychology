@@ -18,7 +18,7 @@ _PACKAGE = "psychology"
 _PACKS_DIR = str(_HERE / "skill-packs")
 _WEB = "--web" in sys.argv
 
-PACKS = []  # Will be populated as packs are added
+PACKS = ["","psych_dev","psych_intro"]  # Will be populated as packs are added
 
 def _web(pack_name, port=8080):
     from engine.web.server import serve
